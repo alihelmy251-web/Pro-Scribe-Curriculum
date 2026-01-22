@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المنصة الشاملة لتعليم فنون الكتابة | المستوى المتقدم</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #27ae60;
+            --accent: #d35400;
+            --bg: #f4f6f7;
+            --card-bg: #ffffff;
+            --text: #2c3e50;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.8;
+            color: var(--text);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+
+        /* الهيكل العام */
+        .header-main {
+            background: linear-gradient(135deg, var(--primary), #34495e);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        /* تنسيق البطاقات التعليمية */
+        .section-title {
+            border-right: 5px solid var(--accent);
+            padding-right: 15px;
+            margin: 50px 0 30px 0;
+            font-size: 2rem;
+            color: var(--primary);
+        }
+
+        .lesson-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border: 1px solid #e1e1e1;
+        }
+
+        .deep-dive {
+            background-color: #eaf2f8;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            border-right: 4px solid var(--primary);
+        }
+
+        .key-concept {
+            font-weight: bold;
+            color: var(--accent);
+        }
+
+        /* صندوق القصة والتحليل */
+        .story-lab {
+            background: #fff;
+            border: 2px solid var(--primary);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-top: 40px;
+        }
+
+        .story-content {
+            padding: 40px;
+            font-family: 'Georgia', serif;
+            font-size: 1.1rem;
+            line-height: 2;
+            background-color: #fdfbf7; /* لون ورق قديم */
+            border-bottom: 2px dashed #ccc;
+        }
+
+        .analysis-section {
+            padding: 30px;
+            background: #f8f9fa;
+        }
+
+        .analysis-point {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .point-icon {
+            background: var(--secondary);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 15px;
+            flex-shrink: 0;
+        }
+
+        .rubric-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .rubric-table th, .rubric-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: right;
+        }
+        .rubric-table th { background-color: #eee; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--primary);
+            color: #bdc3c7;
+            margin-top: 60px;
+        }
+        
+        .highlight-text {
+            background-color: #fff3cd;
+            padding: 2px 5px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+<header class="header-main">
+    <h1> الكتابة الإبداعية</h1>
+    <p>منهج دراسي متعمق: من الفكرة العابرة إلى النص المكتمل</p>
+</header>
+
+<div class="container">
+
+    <div class="lesson-card">
+        <h2>🏛️ مدخل: الكتابة حرفة قابلة للتعلم</h2>
+        <p>
+            يعتقد الكثيرون أن الكتابة وحي يهبط من السماء، لكن الحقيقة هي أن الكتابة "لعبة ممتعة يجب ممارستها بمنتهى الجدية"[cite: 60]. لا يوجد فن يستغني عن التدريب، فكما يتدرب العازف على السلالم الموسيقية، يجب أن يتدرب الكاتب على أدواته[cite: 71]. هذا المنهج ليس عصا سحرية، بل هو "صندوق أدوات" يساعدك على اكتشاف صوتك الخاص[cite: 63].
+        </p>
+    </div>
+
+    <h2 class="section-title">الوحدة الأولى: التنقيب عن الذهب (الأفكار والكتابة الحرة)</h2>
+    <div class="lesson-card">
+        <h3>1. سحر الكتابة الحرة (إسكات الناقد الداخلي)</h3>
+        
+        <div class="deep-dive">
+            <h4>🔍 الشرح المتعمق:</h4>
+            <p>أكبر عدو للكاتب هو "الناقد الداخلي" الذي يهمس لك مع كل جملة: "هذا ركيك، هذا خطأ". الحل هو <span class="key-concept">الكتابة الحرة</span>. هي تدفق مستمر دون توقف، ودون تصحيح للأخطاء.</p>
+            <p><strong>لماذا؟</strong> لأنك عندما تكتب بجدية الأطفال [cite: 42]، فإنك تسمح للعقل الباطن بإخراج جواهر مخبأة لا تظهر بالتفكير المنطقي.</p>
+        </div>
+
+        <h3>2. كن صياد فراشات (التقاط الأفكار)</h3>
+        <p>الأفكار لا تأتي وأنت جالس تنتظرها. يجب أن تكون "صياد فراشات"[cite: 41]. الفكرة قد تكون جملة سمعتها في الحافلة، أو مشهداً عابراً في الشارع. دون كل شيء في دفتر ملاحظاتك، فبدونه ستضيع الفراشات[cite: 45].</p>
+        
+        <div class="lesson-card" style="background:#fff3cd; border:none;">
+            <strong>🚀 تدريب عملي (الترمومتر الحسي):</strong>
+            <br>اذهب لمكان عام واجلس لمدة 15 دقيقة. لا تكتب "قصة". فقط سجل: 3 أصوات تسمعها، 3 روائح تشمها، ولوناً مميزاً تراه. هذه التفاصيل هي وقودك لاحقاً.
+        </div>
+    </div>
+
+    <h2 class="section-title">الوحدة الثانية: هندسة البشر (بناء الشخصية)</h2>
+    <div class="lesson-card">
+        <h3>رسم البورتريهات: الشخصية أعمق من الاسم</h3>
+        <p>أنت ككاتب "رسام بورتريهات". الشخصية ليست مجرد اسم ووظيفة. لكي تكون الشخصية حية، يجب أن تمتلك:</p>
+        <ul>
+            <li><strong>بعداً مادياً:</strong> (مظهر، طريقة مشي، لازمة حركية).</li>
+            <li><strong>بعداً نفسياً:</strong> (مخاوف سرية، عقد قديمة، رغبات مكبوتة).</li>
+            <li><strong>بعداً اجتماعياً:</strong> (علاقاتها، طبقتها الاجتماعية).</li>
+        </ul>
+
+        <div class="deep-dive">
+            <h4>💡 السر الاحترافي: "ارسم نفسك ولكن..."</h4>
+            <p>يمكنك أن تأخذ مشاعرك الشخصية (خوفك من الفقد مثلاً) وتضعها في شخصية مختلفة عنك تماماً (رجل عجوز، أو طفلة صغيرة). هذا ما يسمى "ارسم نفسك ولكن...". هذا يعطي الشخصية صدقاً شعورياً واستقلالاً في آن واحد.</p>
+        </div>
+    </div>
+
+    <h2 class="section-title">الوحدة الثالثة: الهيكل العظمي (الحبكة والثيمة)</h2>
+    <div class="lesson-card">
+        <h3>1. الحبكة: جديلة الأسباب والنتائج</h3>
+        <p>الحبكة ليست "ماذا حدث"، بل "لماذا حدث".</p>
+        <ul>
+            <li><strong>قصة:</strong> الملك مات ثم ماتت الملكة. (سرد زمني ممل).</li>
+            <li><strong>حبكة:</strong> الملك مات، ثم ماتت الملكة <em>حزناً عليه</em>. (سرد سببي مشوق) [cite: 48].</li>
+        </ul>
+        <p>لا تخجل من استعارة الحبكات الكلاسيكية (الانتقام، الرحلة، الحب المستحيل)، حتى شكسبير سرق حبكاته![cite: 49]. العبرة بالمعالجة الجديدة.</p>
+
+        <h3>2. الثيمة: اللحن السري</h3>
+        <p>الثيمة (Theme) هي الفكرة الجوهرية التي تدور حولها القصة دون أن تذكرها صراحة (مثل: العدالة، الوحدة، الخيانة). هي البوصلة الخفية التي توجه كل مشهد[cite: 46].</p>
+    </div>
+
+    <h2 class="section-title">الوحدة الرابعة: العدسة السينمائية (تقنيات السرد)</h2>
+    <div class="lesson-card">
+        <h3>"انظر بقلمك" (أرِني ولا تخبرني)</h3>
+        <p>هذه هي القاعدة الذهبية. بدلاً من أن تقول "كان الجو حاراً" (إخبار)، قل: "كان العرق يتصبب من جبينه ويلتصق قميصه بظهره" (إرائة/وصف).</p>
+        <p>استخدم حواسك الخمس لرسم المشهد. القارئ يريد أن يرى ويسمع ويشم معك، لا أن يقرأ تقريراً إخبارياً.</p>
+    </div>
+
+    <h2 class="section-title" style="color:var(--accent)">🔬 المختبر التطبيقي: من النظرية إلى النص</h2>
+    <p>في هذا الجزء، سنقرأ قصة قصيرة جداً، ثم نقوم بـ "تشريحها" لنرى كيف طُبقت مفاهيم المنهج داخل السطور.</p>
+
+    <div class="story-lab">
+        <div class="story-content">
+            <h3 style="text-align:center;">عنوان القصة: الحقيبة الجلدية</h3>
+            <p>
+                وقف "سالم" أمام باب الشقة الموارب، يفرك إبهامه بسبابة يده اليمنى حتى احمرّ الجلد. رائحة الرطوبة القديمة التي تفوح من الداخل لم تتغير منذ عشرين عاماً، رائحة تشبه رائحة الملابس الصوفية المبللة. 
+            </p>
+            <p>
+                دفع الباب ببطء. الصرير المعدني الحاد جعله ينتفض وكأنه لص. في الزاوية، كانت الحقيبة الجلدية البنية لا تزال قابعة فوق الخزانة، يعلوها غبار كثيف كأنه فرو رمادي. تلك الحقيبة التي أقسم والده ألا يفتحها أحد. الآن، الوالد تحت التراب، والمفتاح الصغير البارد يثقل جيب بنطال سالم.
+            </p>
+            <p>
+                تقدم نحوها. كل خطوة كانت تثير غيمة صغيرة من الغبار. مد يده المرتعشة، تحسس الجلد البارد المتشقق. "لماذا؟" همس لنفسه. لم يكن يبحث عن إرث، كان يبحث عن إجابة لسؤال طارده طفولته كلها: لماذا كان أبوه يبتسم لهذه الحقيبة ويبكي أمامهم؟
+            </p>
+        </div>
+
+        <div class="analysis-section">
+            <h3 style="border-bottom: 2px solid #ddd; padding-bottom:10px;">🔍 التشريح الأدبي (لماذا هذا النص جيد؟)</h3>
+            
+            <div class="analysis-point">
+                <div class="point-icon">1</div>
+                <div>
+                    <strong>الوصف الحسي (أرِني ولا تخبرني):</strong>
+                    <br>الكاتب لم يقل "كان سالم متوتراً". بل قال: <span class="highlight-text">"يفرك إبهامه بسبابة يده اليمنى حتى احمرّ الجلد"</span>. ولم يقل "الرائحة كريهة"، بل شبهها بـ <span class="highlight-text">"الملابس الصوفية المبللة"</span>. هذا هو "النظر بالقلم".
+                </div>
+            </div>
+
+            <div class="analysis-point">
+                <div class="point-icon">2</div>
+                <div>
+                    <strong>بناء الشخصية (الماضي والحاضر):</strong>
+                    <br>تعرفنا على شخصية "سالم" وتاريخه مع والده دون سرد مباشر. المفتاح في جيبه والحقيبة فوق الخزانة يعكسان علاقة مليئة بالأسرار. الشخصية هنا محملة بعبء نفسي (الفضول والخوف).
+                </div>
+            </div>
+
+            <div class="analysis-point">
+                <div class="point-icon">3</div>
+                <div>
+                    <strong>الحبكة (السببية والدافع):</strong>
+                    <br>الحدث ليس مجرد فتح حقيبة. الدافع هو "موت الأب" (سبب) أدى إلى "امتلاك المفتاح" (نتيجة). والصراع ليس مادياً (بحث عن مال) بل نفسي (بحث عن سر ابتسامة الأب وبكائه). هذه هي "الثيمة" أو اللحن السري[cite: 46, 48].
+                </div>
+            </div>
+
+            <div class="analysis-point">
+                <div class="point-icon">4</div>
+                <div>
+                    <strong>الاهتمام بالتفاصيل (صيد الفراشات):</strong>
+                    <br>وصف الغبار بأنه <span class="highlight-text">"كأنه فرو رمادي"</span>. هذا تشبيه مبتكر يدل على أن الكاتب التقط صورة دقيقة وخزّنها ثم استخدمها[cite: 41].
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="lesson-card" style="margin-top:40px; text-align:center;">
+        <h3>📌 الخطوة التالية لك عزيزي الطالب</h3>
+        <p>الآن دورك. لا تنتظر الإلهام. أمسك قلماً، وابدأ في وصف الغرفة التي تجلس فيها الآن وكأنها مسرح لجريمة، أو مكان للقاء عاشقين. اكتب، ثم اشطب، ثم اكتب مرة أخرى.</p>
+        <p><strong>وتذكر:</strong> "الحكاية وما فيها" هي أن تبدأ.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>تم إعداد هذا المنهج التعليمي بواسطة "علي حلمي" و بناءً على الأصول الفنية لكتاب "الحكاية وما فيها" للمؤلف محمد عبد النبي &copy; 2026</p>
+</footer>
+
+</body>
+</html>
